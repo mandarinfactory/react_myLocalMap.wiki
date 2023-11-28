@@ -5,18 +5,12 @@
 ### 💻 코드
 <details>
 <summary>Header.jsx</summary>
-<img src="https://github.com/mandarinfactory/react_myLocalMap/assets/105625996/c05c8a9b-6667-49c1-9de6-609dfc12930e" width="800">
-</details>
-
-<details>
-<summary>API/index.js</summary>
-<img src="https://github.com/mandarinfactory/react_myLocalMap/assets/105625996/4bb4e217-71bb-4718-8a37-35577386e78a" width="800">
+<img src="https://github.com/mandarinfactory/react_myLocalMap/assets/105625996/df6b0e40-83e7-4fed-a4ce-1bd5eb787751" width="800">
 </details>
 
 ## 📷 이미지
 <details>
 <summary>구현 이미지</summary>
 - 카페 메뉴 클릭시
-<img src="https://github.com/mandarinfactory/react_myLocalMap/assets/105625996/fe6dd168-249c-45ab-ae58-107335a2c066" width="800">
-<img src="https://github.com/mandarinfactory/react_myLocalMap/assets/105625996/167e956a-df21-4d43-8ebf-3eb9175452fe" width="800">
+<img src="https://github.com/mandarinfactory/react_myLocalMap/assets/105625996/b521463e-1218-4c63-8eb4-7f9fb07eb253" width="800">
 </details>
